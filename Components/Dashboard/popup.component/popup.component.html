@@ -1,0 +1,13 @@
+<div class="popup-backdrop" *ngIf="visible">
+  <div class="popup">
+
+    <h2>{{ title }}</h2>
+
+    <div class="popup-content">
+      <pre>{{ content }}</pre>
+    </div>
+
+    <button class="close-btn" (click)="close()">Cerrar</button>
+
+  </div>
+</div>

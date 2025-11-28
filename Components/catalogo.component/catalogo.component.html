@@ -1,0 +1,36 @@
+<div class="catalogo-container">
+
+  <div class="buscador">
+    <input
+      type="text"
+      placeholder="Buscar..."
+      [(ngModel)]="terminoBusqueda"
+      (input)="buscar()"
+    />
+  </div>
+  <hr/>
+  <div *ngIf="(productos$ | async)?.length === 0">
+    <p>No hay productos cargados.</p>
+  </div>
+
+  <div class="catalogo-grid">
+
+    <div *ngFor="let producto of (productos$ | async)" class="producto-card">
+
+      <img [src]="producto.imagen" alt="{{ producto.nombre }}" />
+
+      <div class="producto-info">
+        <h3>{{ producto.nombre }}</h3>
+        <p>{{ producto.descripcion }}</p>
+        <p><strong>Precio:</strong> ${{ producto.precio + (producto.precio * .16)}}</p>
+
+        <button (click)="agregarAlCarrito(producto)">
+          Agregar al carrito
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

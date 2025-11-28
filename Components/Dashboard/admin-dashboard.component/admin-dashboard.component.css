@@ -1,0 +1,152 @@
+section, div, form {
+  box-sizing: border-box;
+}
+
+h2, h3, h4 {
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.container,
+.login-container,
+.register-container,
+.forgot-container,
+.reset-container,
+.form-container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff8e7;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+button {
+  background-color: #272727;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.form-container {
+  max-width: 600px;
+}
+
+form div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+input, textarea {
+  padding: 10px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  background: #fff;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+
+button:hover {
+  background-color: #000;
+}
+
+button:disabled {
+  background-color: #777;
+  cursor: not-allowed;
+}
+
+a {
+  color: #c47f00;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: #b00020;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.success {
+  color: #0a8a3a;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+  background: #fff8e7;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+thead {
+  background: #ffd54f;
+}
+
+thead th {
+  padding: 12px;
+  color: #333;
+  font-weight: bold;
+}
+
+tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr:hover {
+  background: #fff1cc;
+}
+
+table button {
+  padding: 6px 10px;
+  margin-right: 6px;
+  font-size: 0.9rem;
+}
+
+.carrito-item {
+  background: #fff8e7;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+}
+
+.dashboard-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.dashboard-container button {
+  margin-top: 12px;
+}
+
+hr {
+  margin: 32px 0;
+  border: none;
+  height: 1px;
+  background-color: #e0e0e0;
+}

@@ -1,0 +1,27 @@
+<div class="register-container">
+  <h2>Crear cuenta</h2>
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <div>
+      <label>Nombre</label>
+      <input formControlName="nombre" />
+    </div>
+    <div>
+      <label>Correo</label>
+      <input formControlName="correo" />
+    </div>
+    <div>
+      <label>Contraseña</label>
+      <input type="password" formControlName="contraseña" />
+    </div>
+    <div>
+
+    </div>
+
+    <div *ngIf="error" class="error">{{ error }}</div>
+    <div *ngIf="success" class="success">{{ success }}</div>
+
+    <button type="submit" [disabled]="form.invalid">Crear cuenta</button>
+  </form>
+  <p>¿Ya tienes cuenta? <a routerLink="/login">Iniciar sesión</a></p>
+  <a routerLink="/forgot-password">¿Olvidaste tu contraseña?</a>
+</div>

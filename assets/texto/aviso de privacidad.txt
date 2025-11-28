@@ -1,0 +1,67 @@
+AVISO DE PRIVACIDAD INTEGRAL DE SUSPLUSH
+1. Identidad y Domicilio del Responsable
+SusPlush, con domicilio en Ciudad de México, México, es responsable del tratamiento de sus
+datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de
+los Particulares (LFPDPPP) y demás normatividad aplicable.
+2. Datos Personales que Recabamos
+SusPlush podrá recabar los siguientes datos personales del Usuario:
+Nombre completo
+Correo electrónico
+Domicilio de envío y facturación
+RFC (en caso de requerir factura)
+Número telefónico
+Datos de pago (transferidos de forma segura por las plataformas de pago)
+Historial de compras y preferencias
+No se recaban datos personales sensibles.
+3. Finalidades del Tratamiento
+Finalidades Primarias:
+Procesar pedidos y pagos.
+Entregar los productos adquiridos.
+Emitir comprobantes fiscales (CFDI).
+Atender solicitudes y aclaraciones.
+Cumplir con obligaciones legales y fiscales.
+Finalidades Secundarias (Opcionales):
+Enviar promociones, descuentos o novedades de productos.
+
+Mejorar la experiencia de compra y navegación en el Sitio Web.
+El Usuario podrá oponerse al uso de sus datos para finalidades secundarias en cualquier
+momento, enviando un correo a protecciondedatos@susplush.com.mx
+.
+4. Transferencia de Datos
+SusPlush no vende ni comparte datos personales con terceros, salvo en los siguientes casos:
+Autoridades competentes, cuando sea requerido por ley.
+Proveedores de servicios logísticos y de pago, estrictamente para cumplir con la entrega o
+procesamiento de la compra.
+Dichas transferencias se realizan conforme al artículo 37 de la LFPDPPP.
+5. Medidas de Seguridad
+SusPlush implementa medidas físicas, técnicas y administrativas razonables para proteger los
+datos personales contra daño, pérdida, alteración o acceso no autorizado.
+La información de pago se procesa mediante plataformas seguras que cumplen con el
+Estándar de Seguridad de Datos para la Industria de Tarjetas de Pago (PCI DSS).
+6. Derechos ARCO (Acceso, Rectificación, Cancelación y Oposición)
+El Usuario podrá ejercer sus derechos ARCO enviando una solicitud al correo
+a21300662@ceti.mx
+, incluyendo:
+Nombre completo y medio de contacto.
+Descripción clara de los datos sobre los que desea ejercer sus derechos.
+Identificación oficial vigente.
+El plazo máximo de respuesta será de 20 días hábiles.
+7. Uso de Cookies y Tecnologías Similares
+El Sitio Web utiliza cookies para mejorar la experiencia del Usuario, facilitar la navegación y
+personalizar contenidos.
+
+El Usuario puede desactivar las cookies desde su navegador; sin embargo, algunas funciones
+del Sitio podrían no operar correctamente.
+8. Revocación del Consentimiento
+El Usuario podrá revocar su consentimiento para el tratamiento de sus datos personales en
+cualquier momento enviando su solicitud a protecciondedatos@susplush.com.mx
+.
+Dicha revocación no tendrá efectos retroactivos sobre tratamientos ya realizados conforme a
+la ley.
+9. Cambios al Aviso de Privacidad
+SusPlush podrá modificar este Aviso de Privacidad en cualquier momento. Las
+actualizaciones estarán disponibles en el sitio web.
+.
+La fecha de la última actualización se mostrará al final del documento.
+10. Fecha de Última Actualización
+6 de octubre de 2025

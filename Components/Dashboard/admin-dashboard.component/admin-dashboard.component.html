@@ -1,0 +1,43 @@
+<div class="dashboard-bar">
+   <button (click)="toggleInventario()">Gestor de Inventario</button>
+   <button (click)="toggleCarrito()">Carrito</button>
+    <button (click)="toggleHistorial()">Historial</button>
+     <button (click)="auth.logout()" class="logout">Cerrar sesión</button>
+    </div>
+     <h2>Bienvenido, {{ user?.nombre }}</h2>
+     <h3>Panel de administrador.</h3>
+      <div *ngIf="mostrarInventario">
+        <app-inventario></app-inventario>
+         <hr /> </div> <div *ngIf="mostrarCarrito">
+          <app-carrito></app-carrito>
+          <hr/>
+          <app-pago></app-pago>
+          <hr/>
+        </div>
+          <div *ngIf="mostrarHistorial">
+            <app-historial-compras></app-historial-compras>
+            <hr/>
+           </div>
+            <app-catalogo></app-catalogo>
+<hr />
+<footer class="footer">
+  <button (click)="abrirAviso()">Aviso de Privacidad</button>
+  <button (click)="abrirTerminos()">Términos y Condiciones</button>
+</footer>
+
+<app-popup
+  [visible]="showAviso"
+  (cerrar)="showAviso = false"
+  title="Aviso de Privacidad"
+  [content]="avisoContenido">
+</app-popup>
+
+
+<app-popup
+  [visible]="showTerminos"
+  (cerrar)="showTerminos = false"
+  title="Términos y Condiciones"
+  [content]="terminosContenido">
+</app-popup>
+
+

@@ -1,0 +1,45 @@
+<h3>Gestión de Inventario</h3>
+<div class="form-container">
+  <h4>{{ modoEditar ? 'Editar Producto' : 'Nuevo Producto' }}</h4>
+
+  <form (ngSubmit)="guardar()">
+    <input type="text" [(ngModel)]="productoActual.nombre" name="nombre" placeholder="Nombre" required>
+    <textarea [(ngModel)]="productoActual.descripcion" name="descripcion" placeholder="Descripción"></textarea>
+    <input type="number" [(ngModel)]="productoActual.precio" name="precio" placeholder="Precio" required>
+    <input type="text" [(ngModel)]="productoActual.imagen" name="imagen" placeholder="URL Imagen">
+    <input type="number" [(ngModel)]="productoActual.stock" name="stock" placeholder="Stock" required>
+
+    <button type="submit">Guardar</button>
+  </form>
+  <hr />
+  <button (click)="nuevoProducto()">Nuevo Producto</button>
+</div>
+
+<hr />
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Precio</th>
+      <th>Stock</th>
+      <th>Opciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let p of productos()">
+      <td>{{ p.id }}</td>
+      <td>{{ p.nombre }}</td>
+      <td>${{ p.precio }}</td>
+      <td>{{ p.stock }}</td>
+      <td>
+  <button (click)="aumentarStock(p)">+</button>
+  <button (click)="disminuirStock(p)">-</button>
+  <button (click)="editar(p)">Editar</button>
+  <button (click)="eliminar(p.id)">Eliminar</button>
+</td>
+
+    </tr>
+  </tbody>
+</table>
